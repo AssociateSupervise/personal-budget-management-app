@@ -45,7 +45,7 @@ Navigate to the reports tab to see detailed breakdowns. You can view your spendi
 
 ### 🔗 Ready to manage your money?
 
-[![Get App](https://img.shields.io/badge/💰_GET_APP-11998E?style=for-the-badge&logoColor=white)](https://share.google/09smkx8m8jaoQnoiO)
+[![Get App](https://img.shields.io/badge/💰_GET_APP-11998E?style=for-the-badge&logoColor=white)](https://share.google/5LfZNfwsZIM8roabv)
 
 </div>
 
@@ -79,7 +79,7 @@ When you log an expense, the app automatically deducts the amount from the accou
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-38EF7D?style=for-the-badge&logoColor=black)](https://share.google/09smkx8m8jaoQnoiO)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-38EF7D?style=for-the-badge&logoColor=black)](https://share.google/5LfZNfwsZIM8roabv)
 
 </div>
 
@@ -132,7 +132,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start managing your money today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/09smkx8m8jaoQnoiO)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/5LfZNfwsZIM8roabv)
 
 <sub>Crafted with precision and ❤️ by the Personal Budget Management App community</sub>
 
